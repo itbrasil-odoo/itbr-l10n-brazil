@@ -9,7 +9,7 @@
     "maintainers": ["renanteixeira"],
     "website": "https://github.com/itbrasil-odoo/itbr-l10n-brazil",
     "depends": ["l10n_br"],
-    "version": "17.0.1.0.0",
+    "version": "18.0.1.0.0",
     "development_status": "Alpha",
     "data": [
         "views/res_bank.xml",
